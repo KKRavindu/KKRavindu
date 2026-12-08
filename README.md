@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Malshan 👋</h1>
+<h1 align="center">Hi, I'm Ravindu Malshan 👋</h1>
 <p align="center">
   <b>Engineering undergraduate at the University of Moratuwa</b><br/>
   AI / ML · Computer Vision · DevOps &amp; MLOps · Full-stack apps
@@ -6,9 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/KKRavindu"><img src="https://img.shields.io/github/followers/KKRavindu?label=Follow&style=social" alt="GitHub followers"/></a>
-  <!-- TODO: replace the links below with your own -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/ravindu-malshan-987465269/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rmalshan654@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
@@ -81,8 +80,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KKRavindu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KKRavindu&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KKRavindu&theme=tokyonight" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KKRavindu&theme=tokyonight" alt="Top languages"/>
 </p>
 
 <p align="center"><i>Always learning, always building. Feel free to reach out!</i></p>
